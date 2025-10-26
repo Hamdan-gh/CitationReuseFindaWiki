@@ -1,14 +1,4 @@
 
-  # Web App PRD Creation
-
-  This is a code bundle for Web App PRD Creation. The original project is available at https://www.figma.com/design/dh2ot5JqsourXvdbf6IMqU/Web-App-PRD-Creation.
-
-  ## Running the code
-
-  Run `npm i` to install the dependencies.
-
-  Run `npm run dev` to start the development server.
-
 
 
   # Citation Reuse Finder
@@ -75,7 +65,7 @@ npm run dev
 
 1. **Enter Wikipedia URL**
    - Paste a Wikipedia article URL (e.g., `https://en.wikipedia.org/wiki/Climate_change`)
-   - Or click one of the example articles
+   - Or any other artcle on wikimedia articles
 
 2. **Analyze Citations**
    - Click the "Analyze Citations" button
